@@ -1,0 +1,6 @@
+node_modules/
+configs/config.yaml
+configs/bind.yaml
+configs/ournotes-bind.yaml
+temp/
+*.log

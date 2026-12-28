@@ -1,0 +1,6 @@
+{
+  "name": "BangDream-plugin",
+  "version": "0.3.0",
+  "description": "TRSS-Yunzai plugin for tsugu-bangdream-bot and Tomori Our Notes backend",
+  "type": "module"
+}

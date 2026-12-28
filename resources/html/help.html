@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>BanGDream！帮助</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #4a3b52;
+  padding: 24px;
+  background: {{bgImage}} center top / cover no-repeat fixed;
+  position: relative;
+}
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 245, 250, 0.4);
+  z-index: -1;
+}
+.container {
+  max-width: 620px;
+  margin: 0 auto;
+}
+.header {
+  text-align: center;
+  padding: 18px 16px 14px;
+}
+.header h1 {
+  display: inline-block;
+  font-size: 24px;
+  letter-spacing: 3px;
+  color: #fff;
+  background: #ff6fa5;
+  padding: 8px 24px;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(255, 111, 165, 0.35);
+}
+.header .sub {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #8a6b7a;
+  line-height: 1.7;
+}
+.prefix-note {
+  margin: 12px 0;
+  padding: 9px 14px;
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px dashed #ff9ec4;
+  border-radius: 10px;
+  font-size: 12px;
+  color: #c44d7a;
+  text-align: center;
+  font-weight: 600;
+}
+.group {
+  margin: 12px 0;
+  background: rgba(255, 255, 255, 0.45);
+  border-radius: 14px;
+  padding: 12px 16px;
+  box-shadow: 0 2px 8px rgba(180, 100, 140, 0.08);
+  backdrop-filter: blur(10px);
+}
+.group-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #e05a8a;
+  margin-bottom: 6px;
+  padding-bottom: 6px;
+  border-bottom: 2px dashed #ffd0e2;
+}
+.cmd-list { list-style: none; }
+.cmd-item {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 8px 6px; gap: 12px;
+}
+.cmd-code {
+  font-size: 12.5px; font-weight: 700; color: #7c5cff;
+  background: rgba(124, 92, 255, 0.08);
+  padding: 3px 9px; border-radius: 6px; white-space: nowrap;
+}
+.cmd-desc { font-size: 12px; color: #a892a3; text-align: right; }
+.footer {
+  text-align: center;
+  margin-top: 14px;
+  padding: 10px;
+  font-size: 11px;
+  color: #9a7a8a;
+  line-height: 1.7;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>{{title}}</h1>
+    <div class="sub">{{subtitle}}<br>{{credit}}</div>
+  </div>
+  <div class="prefix-note">{{prefixNote}}</div>
+  {{#groups}}
+  <div class="group">
+    <div class="group-title">{{groupTitle}}</div>
+    <ul class="cmd-list">
+      {{#commands}}
+      <li class="cmd-item">
+        <span class="cmd-code">{{command}}</span>
+        <span class="cmd-desc">{{description}}</span>
+      </li>
+      {{/commands}}
+    </ul>
+  </div>
+  {{/groups}}
+  <div class="footer">{{footer}}<br>{{version}}</div>
+</div>
+</body>
+</html>

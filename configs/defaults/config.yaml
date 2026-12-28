@@ -1,0 +1,43 @@
+# tsugu 后端地址列表，第一个是默认，后面是备用。
+# 默认后端超时/报错时自动尝试下一个。自建时加 http://127.0.0.1:8080
+backendUrls:
+  - http://tsugubot.com:8080
+
+# 默认服务器列表，按顺序查询。可选 jp / en / tw / cn / kr
+defaultServer:
+  - cn
+  - jp
+
+# 简易背景：开启后后端画图更快，背景更朴素
+useEasyBG: false
+
+# 是否让后端压缩图片（传输快一点，清晰度略降）
+compress: true
+
+# 帮助图背景图，相对插件目录或绝对路径。留空用默认粉色背景
+helpBg: resources/pic/helpbg.jpg
+
+# 图片缓存天数，0 表示不缓存。相同命令直接复用本地缓存
+cacheDays: 7
+
+# 命令前缀别名（帮助菜单里展示用，不参与正则匹配）
+prefixAliases:
+  - 邦多利
+  - 邦邦
+  - bdl
+  - bangdream
+
+# ===== 新邦（BanG Dream! Our Notes）=====
+# Tomori 后端地址，默认本机部署的 http://127.0.0.1:3002
+ournotesBackendUrl: http://127.0.0.1:3002
+
+# 新邦默认展示服务器，按顺序优先。可选 tw / jp / kr / en（新邦没有国服 cn）
+ournotesDefaultServer:
+  - tw
+  - jp
+
+# 新邦图片是否压缩（true 出 JPEG，false 出 PNG）
+ournotesCompress: true
+
+# 新邦图片缓存天数，0 表示不缓存
+ournotesCacheDays: 7
