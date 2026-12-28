@@ -20,7 +20,7 @@
 
 ```bash
 cd plugins
-git clone <本仓库地址> BanGDream-plugin
+git clone https://github.com/HUTao1145141919810/BanGDream-plugin.git
 ```
 
 装完重启云崽，发 `#邦多利帮助` 和 `#新邦帮助` 能出帮助图就算装好了。
