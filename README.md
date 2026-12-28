@@ -14,6 +14,24 @@
 
 **代码可能有没测出来的问题，请自行检查后再部署，别拿生产环境冒险。** 介意的话可以只用上游的 tsugu/Koishi 版本，或者自己二改。
 
+## 截图
+
+`#邦多利帮助`：
+
+<img src="docs/img/help-old.png" width="420" alt="老邦帮助图">
+
+`#新邦帮助`：
+
+<img src="docs/img/help-ournotes.png" width="420" alt="新邦帮助图">
+
+`#邦多利查角色 户山香澄`：
+
+<img src="docs/img/old-character.png" width="360" alt="老邦查角色">
+
+| 新邦 `#新邦查角色 丰川祥子` | 新邦 `#新邦查曲 迷星叫` |
+| :---: | :---: |
+| <img src="docs/img/ournotes-character.png" width="330" alt="新邦查角色"> | <img src="docs/img/ournotes-song.png" width="330" alt="新邦查曲"> |
+
 ## 安装
 
 在云崽根目录开终端：
