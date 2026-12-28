@@ -1,6 +1,6 @@
 # BanGDream-plugin
 
-云崽（Yunzai）能用的 BanG Dream! 查询插件，同时支持老邦和《BanG Dream! Our Notes》（新邦）。
+云崽（Yunzai）能用的 BanG Dream! 查询插件，同时支持老邦和《BanG Dream! Our Notes》（新邦）。当前版本：v0.4.0。
 
 老邦相关功能移植自 Koishi 插件 [koishi-plugin-tsugu-bangdream-bot](https://github.com/Yamamoto-2/tsugu-bangdream-bot)（作者 Yamamoto-2），走 tsugu 后端与 bestdori 数据；新邦相关功能基于 [Tomori-ournotes-bot](https://github.com/Sugar51243/Tomori-ournotes-bot) 后端实现，需要自己部署后端并配置地址，数据来自 bdon.moe 及其备用源。
 

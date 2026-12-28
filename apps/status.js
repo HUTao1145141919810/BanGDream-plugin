@@ -1,4 +1,5 @@
 import { TsuguClient, readConfig, serverIdToName } from '../model/api.js'
+import { PLUGIN_VERSION } from '../model/paths.js'
 
 const PREFIX = '#?(?:邦多利|邦邦|bdl|bangdream)'
 
@@ -23,6 +24,7 @@ export class BangDreamStatus extends plugin {
     const latency = await api.ping()
     const lines = [
       '【BanGDream 插件状态】',
+      `插件版本：v${PLUGIN_VERSION}`,
       `默认服务器：${servers || '未设置'}`,
       `简易背景：${api.useEasyBG ? '开' : '关'}`,
       `压缩图片：${api.compress ? '开' : '关'}`,

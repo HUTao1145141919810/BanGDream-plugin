@@ -3,7 +3,7 @@ import path from 'node:path'
 import yaml from 'yaml'
 import { readConfig } from './api.js'
 import { withPage } from './browser.js'
-import { PLUGIN_ROOT, YUNZAI_ROOT, TEMP_DIR } from './paths.js'
+import { PLUGIN_ROOT, YUNZAI_ROOT, TEMP_DIR, PLUGIN_VERSION } from './paths.js'
 
 export async function renderHelpImage(section = 'old') {
   const outDir = TEMP_DIR
@@ -42,11 +42,7 @@ export async function renderHelpImage(section = 'old') {
   try {
     yzVersion = JSON.parse(fs.readFileSync(path.join(YUNZAI_ROOT, 'package.json'), 'utf8')).version || 'unknown'
   } catch {}
-  let pluginVersion = '0.1.0'
-  try {
-    pluginVersion = JSON.parse(fs.readFileSync(path.join(PLUGIN_ROOT, 'package.json'), 'utf8')).version || '0.1.0'
-  } catch {}
-  tpl = tpl.replace('{{version}}', `云崽 v${yzVersion} · 插件 v${pluginVersion}`)
+  tpl = tpl.replace('{{version}}', `云崽 v${yzVersion} · 插件 v${PLUGIN_VERSION}`)
 
   tpl = tpl.replace('{{title}}', section === 'ournotes' ? '新邦 Our Notes 帮助' : helpYaml.title)
            .replace('{{subtitle}}', section === 'ournotes' ? 'BanG Dream! Our Notes × Tomori 后端' : helpYaml.subtitle || '')
