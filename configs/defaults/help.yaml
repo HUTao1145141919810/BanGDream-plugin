@@ -103,3 +103,7 @@ groups:
         description: "查看后端地址与延迟"
       - command: "#邦多利设置"
         description: "仅主人，QQ 里改配置"
+      - command: "#邦多利更新"
+        description: "仅主人，拉取 GitHub 最新代码"
+      - command: "#邦多利强制更新"
+        description: "仅主人，丢弃本地未提交改动并强制更新"

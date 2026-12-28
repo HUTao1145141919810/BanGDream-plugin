@@ -31,6 +31,15 @@ git clone https://github.com/HUTao1145141919810/BanGDream-plugin.git
 
 git clone 装的，直接 `git pull` 或者用云崽的更新命令拉一下，更新完 `#重启` 才生效。
 
+主人也可以用插件指令更新：
+
+| 指令 | 作用 |
+| --- | --- |
+| `#邦多利更新` | 拉取 GitHub 最新代码，只做 fast-forward，不动本地未提交的改动 |
+| `#邦多利强制更新` | 丢弃本地已跟踪文件的未提交改动并强制更新 |
+
+云崽的 `#全部更新` / `#全部强制更新` 也会自动识别并更新本插件（目录里需要有 `.git`）。`configs/config.yaml`、`configs/bind.yaml` 已通过 `.gitignore` 排除，更新不会覆盖个人配置和绑定数据。
+
 ## 配置
 
 默认配置在 `configs/defaults/config.yaml`，自己的配置写到 `configs/config.yaml`，重启或发一次设置指令后生效。也可以在云崽的锅巴面板里改。
